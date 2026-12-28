@@ -7,7 +7,7 @@
 <p>
   <a href="https://www.linkedin.com/in/crist%C3%B3bal-pulido-venegas-5791b1302/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/cristopv-dev"><img src="https://img.shields.io/badge/GitHub-View_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="mailto:"><img src="https://img.shields.io/badge/Location-Santiago,_Chile-EA4335?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Santiago, Chile"></a>
+  <img src="https://img.shields.io/badge/Location-Santiago,_Chile-EA4335?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Santiago, Chile">
 </p>
 
 **I build reliable, reproducible and auditable data systems.**
