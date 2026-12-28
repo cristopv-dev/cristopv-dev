@@ -20,7 +20,7 @@
 
 ### 🚀 About Me
 
-I hold a degree in **Information and Management Control Engineering** from **Universidad de Chile**.
+I am an **Information and Management Control Engineer** from **Universidad de Chile**.
 
 My work combines business intelligence, statistical analysis, and software engineering to develop reliable, reproducible, and auditable data solutions.
 
