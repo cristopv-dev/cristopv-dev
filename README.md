@@ -1,94 +1,77 @@
 <div align="center">
 
-# Cristóbal Pulido
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,100:1D4ED8&height=120&text=Crist%C3%B3bal%20Pulido&fontSize=32&fontColor=ffffff&fontAlignY=42&desc=Information%20and%20Management%20Control%20Engineer&descSize=16&descAlignY=70" width="100%" alt="Cristóbal Pulido, Information and Management Control Engineer">
 
-### Information & Management Control Engineer · Data Science · Data Quality · AI-Assisted Development
+**Data Quality · Data Science · AI-Assisted Development**<br>
+*I build reliable, reproducible and auditable data systems.*
 
-<p>
-  <a href="https://www.linkedin.com/in/crist%C3%B3bal-pulido-venegas-5791b1302/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/cristopv-dev"><img src="https://img.shields.io/badge/GitHub-View_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/Location-Santiago,_Chile-EA4335?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Santiago, Chile">
-</p>
-
-**I build reliable, reproducible and auditable data systems.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/crist%C3%B3bal-pulido-venegas-5791b1302/)
+![Santiago, Chile](https://img.shields.io/badge/Santiago,_Chile-EA4335?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
 
-I am an Information and Management Control Engineer from the University of Chile. My work sits at the intersection of **data quality, statistical analysis, model governance and software engineering**.
+---
 
-I combine rigorous validation and transparent methodologies with AI-assisted development to turn experiments into practical, reproducible tools.
-
-## 🔬 Focus
-
-- Causal data cleaning and data quality engineering
-- Reproducible research and statistical validation
-- Data governance and model auditing
-- Rule-based data integrity frameworks
-- Agentic workflows and AI-assisted software development
+Engineer from the University of Chile, working at the intersection of **data quality, statistical analysis, model governance and software engineering**.
 
 ## 📌 Featured Projects
 
-### [WolfKatharsis](https://github.com/cristopv-dev/WolfKatharsis)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Local-first causal data cleaning and reproducible quality auditing.**
+### 🐺 [WolfKatharsis](https://github.com/cristopv-dev/WolfKatharsis)
+**Local-first causal data cleaning and reproducible quality auditing** for CSV and Excel files.
 
-WolfKatharsis helps users inspect and clean CSV and Excel data while keeping all analysis on their machine. It combines multilingual schema inference, evidence-backed cleaning recommendations, entity resolution, validation rules and standalone Python script export.
+- Multilingual schema inference
+- Causal cleaning plans and entity resolution
+- Record-level audit trails
+- CLI, local web UI and Python script export
 
-<p>
-  <a href="https://github.com/cristopv-dev/WolfKatharsis"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="WolfKatharsis repository"></a>
-  <a href="https://github.com/cristopv-dev/WolfKatharsis/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-4D6BFE?style=flat-square" alt="WolfKatharsis v1.0.0"></a>
-</p>
+[![Release](https://img.shields.io/github/v/release/cristopv-dev/WolfKatharsis?style=flat-square&color=1D4ED8)](https://github.com/cristopv-dev/WolfKatharsis/releases)
 
-**Key capabilities:** local-only processing · multilingual schema inference · causal cleaning plans · record-level audit trails · CLI and local web interface
+</td>
+<td width="50%" valign="top">
 
-### [Normative Data Analytics](https://github.com/cristopv-dev/normative-data-analytics)
+### ⚖️ [Normative Data Analytics](https://github.com/cristopv-dev/normative-data-analytics)
+**A control and auditing layer for data integrity and model governance**, built in Python.
 
-**A control and auditing layer for data integrity and model governance.**
+- Hard and soft rule evaluation
+- Record quarantine and NCS scoring
+- Independent model diagnostics
+- Limitation-aware reporting
 
-This Python framework evaluates structured datasets and model outputs against explicit hard rules, soft rules and statistical alert channels. It separates batch rejection, record-level quarantine, weighted compliance, traceable violations and independent model diagnostics.
+[![Release](https://img.shields.io/github/v/release/cristopv-dev/normative-data-analytics?style=flat-square&color=1D4ED8)](https://github.com/cristopv-dev/normative-data-analytics/releases)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25704907-1D4ED8?style=flat-square)](https://doi.org/10.5281/zenodo.25704907)
 
-<p>
-  <a href="https://github.com/cristopv-dev/normative-data-analytics"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Normative Data Analytics repository"></a>
-  <a href="https://github.com/cristopv-dev/normative-data-analytics/releases/tag/v1.1.1"><img src="https://img.shields.io/badge/Release-v1.1.1-10B981?style=flat-square" alt="Normative Data Analytics v1.1.1"></a>
-  <a href="https://doi.org/10.5281/zenodo.25704907"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25704907-blue?style=flat-square" alt="Zenodo DOI"></a>
-</p>
+</td>
+</tr>
+</table>
 
-**Key capabilities:** hard/soft rule evaluation · record quarantine · NCS scoring · model auditing · experimental reproducibility · limitation-aware reporting
+## 🧭 How I Work
 
-## 🛠️ Technologies
+**Source data → Validate → Quarantine / Diagnose → Audit trail**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
-
-## 🤖 AI-Assisted Development
-
-I use AI as part of a **reviewable development workflow**, combining implementation assistance with explicit validation, testing and human oversight.
-
-- **GitHub Copilot** — implementation, refactoring and repository-level development assistance
-- **DeepSeek Harness** — experimentation, automation and technical analysis workflows
-- **Claude** — code review, reasoning support and documentation
-- **Google Antigravity** — assisted prototyping and software development
-
-The tools accelerate iteration; my engineering decisions, validations and responsibility remain explicit.
-
-## 🧭 Working Principles
-
-- Prefer traceable evidence over opaque automation
+- Traceable evidence over opaque automation
 - Preserve source context instead of silently overwriting data
-- Separate validation, quarantine and diagnostic channels
 - Make limitations and negative findings visible
-- Build reproducible workflows that can be reviewed and reused
 
-<div align="center">
+## 🛠️ Toolbox
 
-**Building reliable data systems through engineering, research and AI-assisted development.**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-</div>
+## 🤖 AI-Assisted, Human-Reviewed
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![DeepSeek Harness](https://img.shields.io/badge/DeepSeek_Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+These tools speed up iteration; design decisions and validation remain mine.
