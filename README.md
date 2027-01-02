@@ -2,7 +2,75 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,100:1D4ED8&height=120&text=Crist%C3%B3bal%20Pulido&fontSize=32&fontColor=ffffff&fontAlignY=42&desc=Information%20and%20Management%20Control%20Engineer&descSize=16&descAlignY=70" width="100%" alt="Cristóbal Pulido, Information and Management Control Engineer">
 
-**I build reliable data systems and developer tools.**I build reliable data systems and developer tools.*I build reliable, reproducible and auditable data systems.*I build reliable data systems and developer tools.**I build reliable data systems and developer tools.**I build reliable data systems and developer tools.**I build reliable data systems and developer tools.**I build reliable data systems and developer tools.**I build reliable data systems and developer tools.**I build reliable data systems and developer tools.**I build reliable data systems and developer tools.**
+**Data Quality · Data Science · AI-Assisted Development**<br>
+*I build reliable data systems and developer tools.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/crist%C3%B3bal-pulido-venegas-5791b1302/)
+![Santiago, Chile](https://img.shields.io/badge/Santiago,_Chile-EA4335?style=flat-square&logo=googlemaps&logoColor=white)
+
+</div>
+
+---
+
+Engineer from the University of Chile, working at the intersection of **data quality, statistical analysis, model governance and software engineering**.
+
+## 📌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🐺 [WolfKatharsis](https://github.com/cristopv-dev/WolfKatharsis)
+**Local-first causal data cleaning and reproducible quality auditing** for CSV and Excel files.
+
+- Multilingual schema inference
+- Causal cleaning plans and entity resolution
+- Record-level audit trails
+- CLI, local web UI and Python script export
+
+[![Release](https://img.shields.io/github/v/release/cristopv-dev/WolfKatharsis?style=flat-square&color=1D4ED8)](https://github.com/cristopv-dev/WolfKatharsis/releases)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚖️ [Normative Data Analytics](https://github.com/cristopv-dev/normative-data-analytics)
+**A control and auditing layer for data integrity and model governance**, built in Python.
+
+- Hard and soft rule evaluation
+- Record quarantine and NCS scoring
+- Independent model diagnostics
+- Limitation-aware reporting
+
+[![Release](https://img.shields.io/github/v/release/cristopv-dev/normative-data-analytics?style=flat-square&color=1D4ED8)](https://github.com/cristopv-dev/normative-data-analytics/releases)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25704907-1D4ED8?style=flat-square)](https://doi.org/10.5281/zenodo.25704907)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐕 [Westie IDE](https://github.com/cristopv-dev/Westie)
+**Open-source desktop IDE with workspace-aware AI chat** for Windows.
+
+- Monaco editor and TypeScript 7 native language server
+- Model Hub: OpenAI-compatible endpoints and local Ollama
+- Privacy-conscious: the chat sees paths, never file contents
+
+[![Release](https://img.shields.io/github/v/release/cristopv-dev/Westie?style=flat-square&color=1D4ED8)](https://github.com/cristopv-dev/Westie/releases)
+[![CI](https://github.com/cristopv-dev/Westie/actions/workflows/ci.yml/badge.svg)](https://github.com/cristopv-dev/Westie/actions/workflows/ci.yml)
+
+</td>
+<td width="50%" valign="top">
+
+*(More projects coming soon.)*
+
+</td>
+</tr>
+</table>
+
+## 🧭 How I Work
+
+**Source data → Validate → Quarantine / Diagnose → Audit trail**
 
 - Traceable evidence over opaque automation
 - Preserve source context instead of silently overwriting data
