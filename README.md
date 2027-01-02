@@ -47,7 +47,7 @@ Engineer from the University of Chile, working at the intersection of **data qua
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🐕 [Westie IDE](https://github.com/cristopv-dev/Westie)
 **Open-source desktop IDE with workspace-aware AI chat** for Windows.
@@ -58,11 +58,6 @@ Engineer from the University of Chile, working at the intersection of **data qua
 
 [![Release](https://img.shields.io/github/v/release/cristopv-dev/Westie?style=flat-square&color=1D4ED8)](https://github.com/cristopv-dev/Westie/releases)
 [![CI](https://github.com/cristopv-dev/Westie/actions/workflows/ci.yml/badge.svg)](https://github.com/cristopv-dev/Westie/actions/workflows/ci.yml)
-
-</td>
-<td width="50%" valign="top">
-
-*(More projects coming soon.)*
 
 </td>
 </tr>
